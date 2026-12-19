@@ -1,5 +1,7 @@
 # OCaml URL Shortener
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 This project is a simple URL shortener implemented in OCaml and packaged to run as a web server. The server provides functionality to shorten URLs and redirect shortened URLs to their original destinations. The project is Dockerized for easy deployment and setup.
 
 - Features:
